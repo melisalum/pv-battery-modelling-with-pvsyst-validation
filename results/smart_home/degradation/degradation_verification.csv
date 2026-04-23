@@ -1,0 +1,4 @@
+policy,degradation_cost_consistent,degradation_cost_abs_error_gbp
+Policy 1 - Self-Consumption,True,0.0
+Policy 2 - Tariff-Aware,True,0.0
+Policy 3 - Optimised Cost,True,0.0

@@ -1,0 +1,2 @@
+python_hourly_aggregation_preserves_total,python_hourly_aggregation_error_kwh,python_normalized_profile_bounded_0_1,pvsyst_normalized_profile_bounded_0_1,pvsyst_annual_total_matches_reference,pvsyst_annual_total_error_kwh,plots_written_ok,markdown_written_ok
+True,0.0,True,True,True,0.0,True,True

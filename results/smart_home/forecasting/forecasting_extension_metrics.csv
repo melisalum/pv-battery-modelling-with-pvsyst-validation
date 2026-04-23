@@ -1,0 +1,2 @@
+pv_forecast_mae_kw,pv_forecast_rmse_kw,forecast_vs_policy2_net_cost_delta_gbp,forecast_vs_policy2_grid_import_delta_kwh,forecast_vs_policy2_battery_discharge_delta_kwh,forecast_metrics_consistent,forecast_mae_error_abs,forecast_rmse_error_abs
+0.11430180555555557,0.16341549544880307,0.06929497090879622,-7.074007825484728,-4.106924999999961,True,0.0,0.0

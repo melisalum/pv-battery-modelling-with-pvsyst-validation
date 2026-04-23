@@ -1,0 +1,4 @@
+policy,total_ev_energy_required_kwh,total_ev_energy_delivered_kwh,total_ev_energy_unmet_kwh,charging_windows_satisfied,charging_windows_total,ev_requirements_satisfied,ev_energy_from_grid_kwh_est,ev_energy_from_battery_kwh_est,ev_energy_from_pv_kwh_est,total_import_cost_gbp,total_export_revenue_gbp,final_soc_kwh
+Policy 1 - Self-Consumption,530.45,530.4499999999999,3.197442310920451e-14,29.0,29.0,True,516.8128928167177,0.0,13.63710718328228,101.8693433503943,11.311632004085872,2.5
+Policy 2 - Tariff-Aware,530.45,530.4499999999999,3.197442310920451e-14,29.0,29.0,True,511.519426703761,5.293466112956745,13.63710718328228,101.8968306645068,11.55428220371191,2.5
+Policy 3 - Optimised Cost,530.45,530.4499999999999,1.7763568394002505e-14,29.0,29.0,True,522.749015168019,1.0966152019252795,6.604369630055587,96.65974335219727,11.44635554939491,2.5
