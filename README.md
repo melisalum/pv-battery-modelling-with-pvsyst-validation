@@ -1,6 +1,6 @@
 # pv-battery-modelling-with-pvsyst-validation
 
-A clean Python project for smart home energy management with PV + battery dispatch, plus extension workflows for EV charging, heating demand, forecasting, battery degradation, and a PVsyst realism benchmark.
+A project for smart home energy management with PV + battery dispatch, plus extension workflows for EV charging, heating demand, forecasting, battery degradation, and a PVsyst realism benchmark.
 
 ## Tech stack
 - Python 3.10+
